@@ -31,7 +31,7 @@ chains:
           - 0x7d4E742018fb52E48b08BE73d041C18B21de6Fb5 # ETH/USD (Mainnet)
       - name: RedstoneProxy # Reference to global contract definition
         address:
-          - 0xd72a6BA4a87DDB33e801b3f1c7750b2d0911fC6C # BTC/USD (Polygon)
+          - 0xd72a6BA4a87DDB33e801b3f1c7750b2d0911fC6C # RedStone (Mainnet), handler keeps the ETH dataFeedId only
       - name: Chronicle_ETH_USD_3 # Chronicle oracle
         address:
           - 0x46ef0071b1E2fF6B42d36e5A177EA43Ae5917f4E
